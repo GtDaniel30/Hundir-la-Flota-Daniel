@@ -1,21 +1,12 @@
-﻿internal class Program
+﻿using HundirLaFlota.Motor;
+
+class Program
 {
-    private static void Main(string[] args)
+    static void Main()
     {
-        Console.WriteLine("");
+        var juego = new Juego();
+        juego.Iniciar();
     }
-
-    class Juego
-    {
-        
-    }
-
-    class Jugador : Juego
-    {
-        
-    }
-
-
 }
 
 

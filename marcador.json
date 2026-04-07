@@ -1,0 +1,11 @@
+[
+  {
+    "Jugador": "Jugador",
+    "Victoria": true,
+    "Disparos": 39,
+    "Aciertos": 17,
+    "Fallos": 22,
+    "Precision": 43.58974358974359,
+    "Fecha": "2026-04-07T11:30:37.3321359+02:00"
+  }
+]

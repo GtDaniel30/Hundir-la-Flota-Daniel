@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Hundir la flota Daniel Gildres/1.0.0": {
+        "runtime": {
+          "Hundir la flota Daniel Gildres.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Hundir la flota Daniel Gildres/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

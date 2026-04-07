@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Hundir la flota Daniel Gildres")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+83633afcc766de3effe111231e8277c2f1ca1b87")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36ecd74d385646bcf9908cb5ccf2545e6afb22b0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Hundir la flota Daniel Gildres")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Hundir la flota Daniel Gildres")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
