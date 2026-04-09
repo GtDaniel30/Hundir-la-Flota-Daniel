@@ -5,8 +5,8 @@ namespace HundirLaFlota.Dominio
 {
     public class Tablero
     {
-        private readonly Casilla[,] grid = new Casilla[10, 10];
-        private readonly List<Barco> barcos = new();
+        private  Casilla[,] grid = new Casilla[10, 10];
+        private  List<Barco> barcos = new();
 
         public Tablero()
         {
@@ -87,6 +87,7 @@ namespace HundirLaFlota.Dominio
         }
 
         public bool TodaLaFlotaHundida()
+        //  Tiene que haber un barco al menos  y todos los barcos de la lista tienen que estar hundidos
         {
             return barcos.Count > 0 && barcos.All(barco => barco.EstaHundido);
         }

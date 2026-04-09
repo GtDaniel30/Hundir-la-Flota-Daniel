@@ -13,11 +13,11 @@ namespace HundirLaFlota.Motor
             Terminado
         }
 
-        private readonly Renderizador renderizador;
-        private readonly GestorGuardado gestorGuardado;
-        private readonly Marcador marcador;
-        private readonly List<Barco> flotaJugador;
-        private readonly List<Barco> flotaCpu;
+        private  Renderizador renderizador;
+        private  GestorGuardado gestorGuardado;
+        private  Marcador marcador;
+        private  List<Barco> flotaJugador;
+        private  List<Barco> flotaCpu;
         private Fase faseActual;
         private string? ultimoMensajeBatalla;
 
@@ -260,6 +260,7 @@ namespace HundirLaFlota.Motor
         {
             fila = -1;
             columna = -1;
+
 
             if (string.IsNullOrWhiteSpace(texto))
             {

@@ -7,9 +7,9 @@ namespace HundirLaFlota.Motor
         public string Nombre { get; set; }
         public Tablero Tablero { get; set; }
 
-        public int Disparos { get; private set; }
-        public int Aciertos { get; private set; }
-        public int Fallos { get; private set; }
+        public int Disparos { get;  set; }
+        public int Aciertos { get;  set; }
+        public int Fallos { get;  set; }
 
         public double Precision
         {

@@ -30,7 +30,7 @@ namespace HundirLaFlota.Presentacion
         {
             Limpiar();
             DibujarMarcoSuperior(73);
-            DibujarLineaCentrada("HUNDIR LA FLOTA", 73, Colores.Titulo);
+            DibujarLinea("HUNDIR LA FLOTA", 73, Colores.Titulo);
             DibujarSeparador(73);
             DibujarLineaDoble("TU TABLERO", "MAR ENEMIGO", 73, Colores.Texto);
             DibujarLineaDoble(CrearCabeceraColumnas(), CrearCabeceraColumnas(), 73, Colores.Marco);
@@ -122,7 +122,7 @@ namespace HundirLaFlota.Presentacion
         {
             Limpiar();
             DibujarMarcoSuperior(73);
-            DibujarLineaCentrada("🏆 RECORDS 🏆", 73, Colores.Titulo);
+            DibujarLinea("🏆 RECORDS 🏆", 73, Colores.Titulo);
             DibujarSeparador(73);
             DibujarLineaCompleta("Jugador           Disparos   Precision   Resultado   Fecha", 73, Colores.Marco);
 
@@ -246,7 +246,7 @@ namespace HundirLaFlota.Presentacion
             Console.ResetColor();
         }
 
-        private void DibujarLineaCentrada(string contenido, int ancho, ConsoleColor? color = null)
+        private void DibujarLinea(string contenido, int ancho, ConsoleColor? color = null)
         {
             int anchoUtil = ancho - 1;
             int espacios = Math.Max(0, (anchoUtil - contenido.Length) / 2);

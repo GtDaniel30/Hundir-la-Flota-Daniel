@@ -23,6 +23,7 @@ namespace HundirLaFlota.Dominio
             Impactos++;
         }
 
+        // Si esta hundido cuando los impactos son iguales o mayores que su tamaño
         public bool EstaHundido => Impactos >= Tamano;
     }
 }
